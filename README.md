@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me  
 
-- 🎓 B.Tech IT Student  
+- 🎓 B.Tech CSE  Student  
 - 💻 Passionate Full Stack Developer  
 - 🏆 Smart India Hackathon (SIH) Participant  
 - 🔥 Building Real-World Scalable Apps  
