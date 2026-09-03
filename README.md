@@ -149,7 +149,7 @@ Participating in **Smart India Hackathon (SIH)** and building technology-focused
 
 <p align="center">
   <a href="https://github.com/raziquehasan">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=raziquehasan&theme=react-dark" width="95%" alt="Razique Hasan GitHub Activity Graph" />
+    <img src="https://github-readme-activity-graph-rho-bice.vercel.app/graph?username=raziquehasan&theme=react-dark&hide_border=true&area=true" width="95%" alt="Razique Hasan GitHub Activity Graph" />
   </a>
 </p>
 
