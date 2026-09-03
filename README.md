@@ -149,7 +149,7 @@ Participating in **Smart India Hackathon (SIH)** and building technology-focused
 
 <p align="center">
   <a href="https://github.com/raziquehasan">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=raziquehasan&theme=react-dark&hide_border=true&area=true&custom_title=Razique%20Hasan%27s%20GitHub%20Activity%20Graph" width="95%" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=raziquehasan&theme=react-dark" width="95%" alt="Razique Hasan GitHub Activity Graph" />
   </a>
 </p>
 
@@ -161,10 +161,10 @@ Participating in **Smart India Hackathon (SIH)** and building technology-focused
 Full-Stack Engineering   ████████████████████
 Backend Development       ███████████████████░
 AWS & Cloud               ██████████████████░░
-Docker & CI/CD             ██████████████████░░
-Kubernetes                 ███████████████░░░░░
-DSA & Problem Solving      ████████████████░░░░
-System Design              ██████████████░░░░░░
+Docker & CI/CD            ██████████████████░░
+Kubernetes                ███████████████░░░░░
+DSA & Problem Solving     ████████████████░░░░
+System Design             ██████████████░░░░░░
 ```
 
 ---
