@@ -147,12 +147,15 @@ Participating in **Smart India Hackathon (SIH)** and building technology-focused
 
 ## 📈 GitHub Activity Graph
 
-<p align="center">
-  <a href="https://github.com/raziquehasan">
-    <img src="https://github-readme-activity-graph-rho-bice.vercel.app/graph?username=raziquehasan&theme=react-dark&hide_border=true&area=true" width="95%" alt="Razique Hasan GitHub Activity Graph" />
-  </a>
-</p>
+## 📈 GitHub Contribution Graph
 
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/409ba5/raziquehasan"
+    alt="Razique Hasan's GitHub Contribution Graph"
+    width="95%"
+  />
+</p>
 ---
 
 ## 🎯 Current Focus
